@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Java Scropt</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="role the dice/001.jpg">
+</head>
+
+<body>
+    <div>
+
+        <h1 id="FirstId"></h1>
+        <p id="FirstPara"></p>
+
+        <br><br>
+
+        <label>Username :</label>
+        <input id="MyInputUsername">
+        <button id="MySumiteUswrname">Submit</button>
+
+        <br><br>
+
+        <h3>Your name is: <span id="UsernamePut"></span></h3>
+    </div>
+    <div>
+        <h2>Type conversion</h2>
+        <br><br>
+
+        <label for="InputAge">Enter Age</label>
+        <input id="InputAge" type="text">
+        <button id="SubmitAge">Submit</button>
+
+        <h4 id="InputAgePut"></h4>
+    </div>
+    <div>
+        <h2>Random OTP generator</h2><br>
+
+        <button onclick="generateOtp()">Generate OTP</button><br>
+        <label id="optgenerate"></label>
+
+        <br><br>
+
+        <input type="text" id="InputNum" placeholder="Enter OTP">
+        <button onclick="submitOtp()">Submit</button>
+
+        <br><br>
+
+        <label id="otpcheck"></label>
+    </div>
+
+    <div>
+        <h2>Checked property</h2>
+        <h3>Enter your gender</h3>
+
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label><br>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label><br>
+
+        <br>
+        <button onclick="checkGender()">Submit</button>
+        <p id="result"></p>
+    </div>
+
+
+    <div>
+        <h2>Ternary Operator</h2>
+        <h3>Enter your salary</h3>
+
+        <input type="text" id="getSalary"><br>
+        <button onclick="checkTax()">Submit</button>
+
+        <p id="putSalary"></p>
+    </div>
+
+    <div>
+        <h2>Refining enter name</h2>
+        <h3>EX :- "  hEllO "</h3><br>
+        <input type="text" id="Trimedusername"><br>
+        <button onclick="refineusername()">Enter</button>
+        <h3 id="putUsername"></h3>
+    </div>
+
+    <!-- ✅ Script ONLY ONCE & at END -->
+    <script src="script.js"></script>
+</body>
+
+</html>
